@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HisabPro ERP</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">HisabPro</div>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#modules">Modules</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <p class="badge">Cloud ERP for Small Businesses</p>
+            <h1>Manage your business from one simple dashboard.</h1>
+            <p class="hero-text">
+                HisabPro helps small shops and growing businesses manage sales, inventory, invoices, customers, and
+                reports with ease.
+            </p>
+
+            <div class="hero-buttons">
+                <button onclick="showMessage()">Request Demo</button>
+                <a href="#features" class="secondary-btn">Explore Features</a>
+            </div>
+
+            <p id="message"></p>
+        </div>
+    </section>
+
+    <section id="features" class="section">
+        <h2>Why choose HisabPro?</h2>
+        <p class="section-text">
+            A clean, simple, and modern ERP system designed for daily business operations.
+        </p>
+        <div class="grid">
+            <div class="card">
+                <h3>Fast Billing</h3>
+                <p>Create invoices quickly and keep proper customer records.</p>
+            </div>
+            <div class="card">
+                <h3>Inventory Control</h3>
+                <p>Track stock, product prices, purchase cost, and low inventory.</p>
+            </div>
+            <div class="card">
+                <h3>Customer Management</h3>
+                <p>Maintain customer history, contact details, and purchase records.</p>
+            </div>
+            <div class="card">
+                <h3>Business Reports</h3>
+                <p>View sales, profits, expenses, and performance reports easily.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="modules" class="section light">
+        <h2>ERP Modules</h2>
+
+        <div class="module-list">
+            <span>Sales</span>
+            <span>Inventory</span>
+            <span>Customers</span>
+            <span>Invoices</span>
+            <span>Reports</span>
+            <span>Users & Roles</span>
+        </div>
+    </section>
+
+    <section id="pricing" class="section">
+        <h2>Simple Pricing</h2>
+        <div class="pricing-card">
+            <h3>Starter Plan</h3>
+            <h1>Rs. 2,999</h1>
+            <p>per month</p>
+
+            <ul>
+                <li>Product management</li>
+                <li>Customer records</li>
+                <li>Invoice creation</li>
+                <li>Basic reports</li>
+
+            </ul>
+
+            <button onclick="showMessage()">Start Free Trial</button>
+        </div>
+    </section>
+
+    <section id="contact" class="section light">
+        <h2>Contact Us</h2>
+        <p class="section-text">Want to try HisabPro? Send us a message.</p>
+
+        <form>
+            <input type="text" placeholder="Your name" />
+            <input type="email" placeholder="Your email" />
+            <textarea placeholder="Your message"></textarea>
+            <button type="button" onclick="showMessage()">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 HisabPro ERP. Built for cloud deployment practice.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
